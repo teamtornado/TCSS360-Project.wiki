@@ -12,3 +12,6 @@ Minutes: https://docs.google.com/document/d/1_AKc5TSkLgD6xw5BgOoWFZwcgj08mMinJiN
 
 Contact:
 ttornado360@gmail.com
+
+UML first draft:
+![](https://drive.google.com/file/d/1g6cJ1UCngnjqZJQ5j0iuUyStdGXqgCeN/view?usp=sharing)
