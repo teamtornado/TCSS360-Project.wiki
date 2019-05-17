@@ -25,6 +25,10 @@ UML second draft:
 
 ![https://drive.google.com/file/d/1ckigP3u4a9b76Bj1Q-VkYN0T1mo_rFLH/view?usp=sharing](https://github.com/teamtornado/TCSS360-Project/blob/master/Sequence%20Diagram/UML-Draft2.png)
 
+UML third draft:
+
+![https://drive.google.com/open?id=1a8LGREk_wLK_5bvVwCvx3dXnY-oCGCt8]
+
 About Sequence Diagram:
 
 ![](https://github.com/teamtornado/TCSS360-Project/blob/master/Sequence%20Diagram/About%20Sequence.png)
