@@ -27,7 +27,7 @@ UML second draft:
 
 UML third draft:
 
-![https://drive.google.com/open?id=1a8LGREk_wLK_5bvVwCvx3dXnY-oCGCt8]
+https://drive.google.com/open?id=1a8LGREk_wLK_5bvVwCvx3dXnY-oCGCt8
 
 About Sequence Diagram:
 
