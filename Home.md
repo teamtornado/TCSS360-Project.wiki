@@ -21,5 +21,5 @@ Deliverable 1:
 https://docs.google.com/document/d/1HfjWZtZ3os3Q2F3RAY7PqwKGVBIjkL8hln8BPsJt7No/edit
 
 
-UML first draft:
+UML second draft:
 https://drive.google.com/file/d/1ckigP3u4a9b76Bj1Q-VkYN0T1mo_rFLH/view?usp=sharing
