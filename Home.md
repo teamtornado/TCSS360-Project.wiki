@@ -28,3 +28,7 @@ UML second draft:
 About Sequence Diagram:
 
 ![](https://github.com/teamtornado/TCSS360-Project/blob/master/Sequence%20Diagram/About%20Sequence.png)
+
+User Story 1 Sequence Diagram:
+
+![](https://github.com/teamtornado/TCSS360-Project/blob/master/Sequence%20Diagram/User%20Story%201%20Sequence%20Diagram.png)
